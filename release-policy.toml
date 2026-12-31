@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+# Copyright (C) 2026 The YouNiXNU Project
+
+schema_version = 1
+
+[policy]
+allowed_targets = []
+require_clean_worktree = true
+require_manifest_pins = true
+require_no_policy_override = true
+notes = "Default deny policy: no targets are authorized for official release."

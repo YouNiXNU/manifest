@@ -1,0 +1,625 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+# Copyright (C) 2026 The YouNiXNU Project
+# Ordered OS-scope XNU patch series for macos27 (references external/unixnu in-place).
+# Patch files remain in external/unixnu preserving original authorship and licenses verbatim.
+
+schema_version = 1
+os = "macos27"
+xnu = "xnu-12377"
+patch_root = "external/unixnu"
+
+[[patch]]
+file = "patches/xnu-12377/zzz-boot-progress.patch"
+sha256 = "2e765b4416bab549027a7024c4777b003ca833b80addcc29daafbbcf65241e28"
+reason = "Shared Darwin 26 / boot-progress OS profile patch (#103..#107) applied after soc: patches; keep in downstream OS scope so soc: ordering (#101..#102) is strictly preserved."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:patches/xnu-12377/zzz-boot-progress.patch@7b0219043e0f"
+
+[[patch]]
+file = "patches/xnu-12377/darwin26-syscalls.patch"
+sha256 = "2ab24cdeccf66df94590b6054eeec54054769e59c99769859a557f3eb385d438"
+reason = "Shared Darwin 26 / boot-progress OS profile patch (#103..#107) applied after soc: patches; keep in downstream OS scope so soc: ordering (#101..#102) is strictly preserved."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:patches/xnu-12377/darwin26-syscalls.patch@f7ea553bd38d"
+
+[[patch]]
+file = "patches/xnu-12377/darwin26-kpi.patch"
+sha256 = "ff00540665aadcf36caa3a42c81f6b2456d710171caf49a43146ceb42dd609a3"
+reason = "Shared Darwin 26 / boot-progress OS profile patch (#103..#107) applied after soc: patches; keep in downstream OS scope so soc: ordering (#101..#102) is strictly preserved."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:patches/xnu-12377/darwin26-kpi.patch@7b0219043e0f"
+
+[[patch]]
+file = "patches/xnu-12377/darwin26-launch-constraint-kpi.patch"
+sha256 = "b83a0d1657e5f72eb33778daf7199fe6ace5ae2efacc8720a263154619ea2749"
+reason = "Shared Darwin 26 / boot-progress OS profile patch (#103..#107) applied after soc: patches; keep in downstream OS scope so soc: ordering (#101..#102) is strictly preserved."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:patches/xnu-12377/darwin26-launch-constraint-kpi.patch@6c8423f5850e"
+
+[[patch]]
+file = "patches/xnu-12377/darwin26-shared-region.patch"
+sha256 = "2f936e9d87d2724f569e43e1847c13a3cd4859eb0ec0f8fbb6956ae1bd779723"
+reason = "Shared Darwin 26 / boot-progress OS profile patch (#103..#107) applied after soc: patches; keep in downstream OS scope so soc: ordering (#101..#102) is strictly preserved."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:patches/xnu-12377/darwin26-shared-region.patch@7b0219043e0f"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-machine-config.patch"
+sha256 = "742dcded530a5ea7fa73e74959b5d0e42186c94776312cec90872a334a7c7362"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-machine-config.patch@3b4393bee9ba"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-disable-ios-cs-enforcement.patch"
+sha256 = "774cd0e93fcd5a1dd030482d85ba58115094831183e4a423a27eb256190f65cd"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "withered"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-disable-ios-cs-enforcement.patch@8f689ff5698a"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-perf-strip-dev-overhead.patch"
+sha256 = "23bb88b21a5e72338eba4ac325cce1d02af3c2ff372d80ebd37af73679e66942"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "huanmeng"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-perf-strip-dev-overhead.patch@4e9ef6491812"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-target-kernel.patch"
+sha256 = "f182317b88d22160938c605582655a4b396a29064cb8e0eebf806c94881c0f64"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-target-kernel.patch@9a5c79b7f249"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-darwin26-kpi.patch"
+sha256 = "329377813816cefb7546b7e3f79933dffe24ea5e75a4f4df569453137ee01781"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-darwin26-kpi.patch@55c6ccf37d29"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-owner-data-firmlinks.patch"
+sha256 = "b286c46973a87a78ca297fae195ea173ce707bb38290993d385c76c733f7abda"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "bluseliu50"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-owner-data-firmlinks.patch@96008ea8c243"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-verbose-text-console.patch"
+sha256 = "5c92f574d1e6b5458a61ea9335a5cc44a6b6627a017a8b56c603aec7533dc8b2"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-verbose-text-console.patch@bb8e181a2b64"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-user-address-space.patch"
+sha256 = "f28a535b4bd10accaa2e7d58d137e41a04e6d78619854112dd21c08bc55d5c53"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-user-address-space.patch@06872b1bf3dc"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-union-one-volume.patch"
+sha256 = "d4b1eecd98f531812ff0e23ca6aadf82887fe4838cc589f2a8ab96ec3f3e5e12"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-union-one-volume.patch@f7ea553bd38d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-union-shutdown.patch"
+sha256 = "77c5478988842db076e3229be30e3cc408b8162eda32c6aa14803d4f665eb688"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "Jelly10086"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-union-shutdown.patch@b131813a3232"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-kqworkloop-limits.patch"
+sha256 = "06e696b92c8b61e0a16854059becc7a2cc95954970d49ce453e377e0eaf0d3c9"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-kqworkloop-limits.patch@9309b66af9aa"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-exec-log.patch"
+sha256 = "a9b871d73df01e6a345465d7df4dd8e0854c0a47e33f4bd1ef65d7f32d06c571"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-exec-log.patch@4babe12292c2"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-apfs-boot-shim.patch"
+sha256 = "c63608ef2f55fbfb9ed3dd66620649f297d1aa703e4f7f0f8c0205cfb2f97689"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "Jelly10086"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-apfs-boot-shim.patch@1a28bc300f91"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-read-only-system-volume.patch"
+sha256 = "e902f4eccd55e174674ba19accafe06680d8456d75ed2a160b61d0e022f65867"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "bluseliu50"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-read-only-system-volume.patch@96008ea8c243"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-rw-held-report.patch"
+sha256 = "645bf6477c424e91ac8e6584e944c8e2a14303eb73c6928036f08e3aea18c5ac"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-rw-held-report.patch@3e10ffb715b4"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-end-rename-swap.patch"
+sha256 = "0128a7357f9cb9a5c7ae8e047d7bb2284e2f3d4c82be2d7a1346dbaae6833d2b"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-end-rename-swap.patch@b8148e4ec4e2"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-service-port-derive-check.patch"
+sha256 = "cb5699ea7b2147154e2226ed25a215e913dded24ef833e43eed35d8b09196e3f"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-service-port-derive-check.patch@7ebe83b2c5ea"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-gpu-bundles.patch"
+sha256 = "4ee8429db41ce56fb2f71628fd08a581749f0fbe53ca418960970e6aaa80ec4f"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "bluseliu50"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-gpu-bundles.patch@96008ea8c243"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-owner-root-authenticated-open.patch"
+sha256 = "957d750a135537a82efbce283f5e6c6ef08105b3e4e371ce8663283820a56b5b"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-owner-root-authenticated-open.patch@eda8288988f3"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-hardware-volume.patch"
+sha256 = "2045ddb651ac999851f54cb590b2e3cadd4d260a9d93d7faca11b4de8a8a8d6a"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "bluseliu50"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-hardware-volume.patch@96008ea8c243"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-droidvm-k27-parity.patch"
+sha256 = "6f1cd7711aefa6afec92650c3e84199df1f1018ac5ea5c6c1dd8549812fc528c"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-droidvm-k27-parity.patch@f7ea553bd38d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-app-cryptex.patch"
+sha256 = "9d7d516c15e06ff9674ef2a840333f96136eef0bc4abe54cb050e85face9c343"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "bluseliu50"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-app-cryptex.patch@96008ea8c243"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-vm-volume.patch"
+sha256 = "57f4a4a0660486c4475f9588ee1375726fad3f87e4ce4e40db870eb1f7a40d67"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "bluseliu50"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-vm-volume.patch@96008ea8c243"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-addon-sbin.patch"
+sha256 = "ce3d5cab2de24e4eb052885d6c6ea358d89364e9ac6e6eb8bbb6a265eb158687"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "lihaoyun6"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-addon-sbin.patch@2521bdfd9eec"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/window-memory-excluded-ranges.patch"
+sha256 = "a53fdc0d23cdac9d8764e81e64a37cbfa8cb46967ea1151ca7eedd20467fb9e0"
+reason = "Byte-identical to fuxi device patch fuxi-window-memory-excluded-ranges.patch, but sits between macOS-27 OS patches and overlaps pmap/vm files; keep in exact downstream order until order-independent refactoring."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/window-memory-excluded-ranges.patch@8b3aae67a558"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/xnuconfig-macos-memorystatus-policy.patch"
+sha256 = "d0cb7dc1b0f26253bfd4ab3b7db178456588e1f1436f2704e8568c3568dee74b"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/xnuconfig-macos-memorystatus-policy.patch@8b3aae67a558"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/xnuconfig-work-interval-counters.patch"
+sha256 = "32ca7ef7a42211019b0241933decda97f087e359806b8b426438710615d60e44"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/xnuconfig-work-interval-counters.patch@8b3aae67a558"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/xnuconfig-timebase-trap-count.patch"
+sha256 = "dd508b13e5c42999d083fee3ca8b473d81e106ac3ba486ce16989098a118d96c"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/xnuconfig-timebase-trap-count.patch@8b3aae67a558"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/vfs-union-readdir-report.patch"
+sha256 = "5b2e6c608c0ec541eef22cbbb0bd6e4f3294dd2e97f6134995902429f6126021"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "bluseliu50"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/vfs-union-readdir-report.patch@96008ea8c243"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/vfs-union-below-walk.patch"
+sha256 = "3927500afda98a2891e343fedf55da36880706327a0d98853c44b4912bfd2973"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "bluseliu50"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/vfs-union-below-walk.patch@96008ea8c243"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/vmwait-vnode-pager-peek-name.patch"
+sha256 = "34ed2da324eedf57ee7d8ae905a0d325fe33c463380ee9ac2e04a2d4c2ee8b93"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/vmwait-vnode-pager-peek-name.patch@8b3aae67a558"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/kperf-timebase-scale-no-division.patch"
+sha256 = "370fc00a276422d1af727f54e248d03d6bd58a320e29cc86d379afe0852de771"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/kperf-timebase-scale-no-division.patch@8b3aae67a558"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/kperf-static-if-builtin-args.patch"
+sha256 = "a49f70ab09698d189b110542b1c3ce926c3377b9ab5b2da6cd71fe486910bc77"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/kperf-static-if-builtin-args.patch@8b3aae67a558"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cshash-native4k-stats.patch"
+sha256 = "8c58ab81d9a03a729e351fda3657602c6270ff872183abff7f8afaf2f46d730c"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cshash-native4k-stats.patch@8b3aae67a558"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/payload-boot-memory-report.patch"
+sha256 = "57e4e44e4b68796e9b42a97d6bffd264e687b3c0e92956fd961118a7f76f9a1f"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/payload-boot-memory-report.patch@8b3aae67a558"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/payload-addon-release.patch"
+sha256 = "727ecd908d5f7657e7bdd5fb64e4849035010c4d396714c4ed94d1f8534132fa"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "bluseliu50"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/payload-addon-release.patch@96008ea8c243"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cshash-native4k-parallel.patch"
+sha256 = "009aca233c9a39043bd8bd49d5e29eb843bc9c8187d3d6cd6c1c11c29db39090"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cshash-native4k-parallel.patch@8b3aae67a558"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/gpubundle-system-extensions-view.patch"
+sha256 = "9468f98c4607b6fccfff83fe6d616ec3aa72912b8134458555aec6addb860757"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "Jelly10086"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/gpubundle-system-extensions-view.patch@dee112037be9"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/timebase-user-scaled-read.patch"
+sha256 = "15e12fbef76af69ec2db486d471d9bc2e87c4f2469b4f4132795cadc3c9e154b"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/timebase-user-scaled-read.patch@8b3aae67a558"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cshash-native4k-lazy.patch"
+sha256 = "8ba554c3de727b89ab52dd937ea154582ac2e8c512d2b52987d378512ac724af"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cshash-native4k-lazy.patch@ae37fd7d71b0"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/gpucache-system-shader-cache-view.patch"
+sha256 = "821c08e837cee037c5fd6b7c6280d6a24695abb42e907facbef0c0c033361e53"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "bluseliu50"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/gpucache-system-shader-cache-view.patch@96008ea8c243"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/payload-radix-root-at-startup.patch"
+sha256 = "9cdc7cd087396d2329a889ccfd2e72ebafc87be46d5184fff115ed094b5e0daa"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/payload-radix-root-at-startup.patch@72158cbef6b2"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cssha-digest-time.patch"
+sha256 = "35c566f43145e86dca35b1e3de1bf4489afc341bab08219fea5ef57731af8959"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cssha-digest-time.patch@d35221207e30"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/gpupool-device-pager-close.patch"
+sha256 = "cc7b0fc02cf2a4a4c417c3c1e219b36e178cdee63d5ebac92ab6978ded8203a9"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/gpupool-device-pager-close.patch@94373bfd2b0c"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/memwired-kc-segment-release.patch"
+sha256 = "c2fa78ec97d6c0cd812d781ef9b8a95f356ca728c9ba86834c494aaffd0b69c0"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/memwired-kc-segment-release.patch@984ac67efdbb"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/memwired-cs-lazy-page-chunks.patch"
+sha256 = "1dfedaa1b2bcd50d267ac123af6690965f0404f731ed80a02ffbe6431a2b2ded"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/memwired-cs-lazy-page-chunks.patch@984ac67efdbb"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/platform-error-name-address.patch"
+sha256 = "2e50174296dfba7ad9c3d2bad55c1e95adffba83abd5545b52e08b7a1c576899"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/platform-error-name-address.patch@eb0a9876d285"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/window-outside-memory-adoption.patch"
+sha256 = "9496b5b0f92c93e55a00f878a8619e8f5ec9839dc82be71408bc3e408cf36f53"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/window-outside-memory-adoption.patch@f7ea553bd38d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/contig-search-report.patch"
+sha256 = "611141ba904a2022017a75c008a2dfe7051e3a9b3dbfaa8cdd130e9c4ef7d5b1"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/contig-search-report.patch@06592fddad77"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/kmem-alloc-failure-report.patch"
+sha256 = "c4d20883a56d7cd8df2a85e5eebe8d96407be746fbe2f67fd98202da3c3e562b"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/kmem-alloc-failure-report.patch@36c32b1229e3"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-4k-zone-va-budget.patch"
+sha256 = "8f81d764410b4b4844edb67c6d919eedf23d7117bc06fbacb7536774d0fd1aac"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "Jelly10086"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-4k-zone-va-budget.patch@4fc66433f724"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cshash-signed-text-revalidation.patch"
+sha256 = "8fc6592e05813419170406dc409ae3bc478a3b836811c0e3edebee6cdf636323"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cshash-signed-text-revalidation.patch@da1f780f110d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cshash-compressed-text-revalidation.patch"
+sha256 = "931540e1283de1aaac3178166a7d6e0f632faacb5f3f75abe4023a145dfca5e0"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rponeawa"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cshash-compressed-text-revalidation.patch@9bcb6de3acb3"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cshash-timebase-fixup-revalidation.patch"
+sha256 = "1d01bfe4339a8c3ecbf95f7a217b3e7a2d804bc51730ea4c74f9f9ca04223dd7"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "huanmeng"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/cshash-timebase-fixup-revalidation.patch@a722990f8239"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-addon-applications.patch"
+sha256 = "0724f6849d7522118b0bcb2b32d0b54d6cb60421e84ea6bc1f1cf01ba180dc2d"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "Jelly10086"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-addon-applications.patch@89612b224d54"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-gpu-bundle-stale-dylib-cleanup.patch"
+sha256 = "4f140710a4f2ad795959367bb2ed53b721509ddf01014159fd419f6ca4c9be73"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-gpu-bundle-stale-dylib-cleanup.patch@f7ea553bd38d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-gpu-bundles-sandbox-map.patch"
+sha256 = "2e99b4f4d0eeffcd24b676d8e0019cc6958eb72e0662230a3826a2e345949d05"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-gpu-bundles-sandbox-map.patch@f7ea553bd38d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-vmm-present-proc-filter.patch"
+sha256 = "6431087b5bd1825789c4888bfbaf981b3b33e0833fae426dbd513bdef629fb46"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "huanmeng"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-vmm-present-proc-filter.patch@cf924b27d6d1"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-corebrightness-physical-blcontrol.patch"
+sha256 = "7dc92df0d5beac6eedf2d368d281b0f8f98a4f614c647278b3d787ffc3c3e85a"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "Jelly10086"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-corebrightness-physical-blcontrol.patch@971e946ff606"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/xnuconfig-macos-pageout-balance.patch"
+sha256 = "d78ebc2cd6006dbe0abbde17b06cf4397e018eff06285c6f8c3735cdb58789fc"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "Jelly10086"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/xnuconfig-macos-pageout-balance.patch@5c6e17802241"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/switch-dyld-shared-region-lazy-cow.patch"
+sha256 = "237b68834e3dc4640690811fc01f9266519315caf4d5b75e1d971f1567a2af76"
+reason = "macOS-27 OS profile patch containing GPL-2.0-only SPDX header; MUST NOT be imported into APSL-2.0 kernel_common (UCK). Retained in downstream OS patch order."
+owner = "Jelly10086"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/switch-dyld-shared-region-lazy-cow.patch@400dbbb5c94d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/switch-memorystatus-clean-warn.patch"
+sha256 = "a8ffa31eff167ebda3b5598b7014236b0cff70fb2df24aef857d192160bf314f"
+reason = "macOS-27 OS profile patch containing GPL-2.0-only SPDX header; MUST NOT be imported into APSL-2.0 kernel_common (UCK). Retained in downstream OS patch order."
+owner = "Jelly10086"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/switch-memorystatus-clean-warn.patch@400dbbb5c94d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/xnuconfig-macos-idle-compressor.patch"
+sha256 = "2e864877d7068c5d9318cdc4090c549675f8a317f0d555f3a94bf97cd8108363"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "huanmeng"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/xnuconfig-macos-idle-compressor.patch@4a4dbb036512"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-owner-volume-group.patch"
+sha256 = "8e0cbeb1a9d993c7a0f57964fb81d3bb1efc15d78476197b02b747c1515fdc31"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "lihaoyun6"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-owner-volume-group.patch@44ed3bf26dbb"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/iokit-dt-property-miss-report.patch"
+sha256 = "8ff27c9cfa6e826ef14bf7548bf9e0cbc5937c61a6ba0b2edd9466e2c36e2537"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/iokit-dt-property-miss-report.patch@f7ea553bd38d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/iokit-fairplay-uc-call-report.patch"
+sha256 = "6c4c5748272da6a730c88f15dfcf7166dee6ca1c89feea568fa7238dbebab95a"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/iokit-fairplay-uc-call-report.patch@f7ea553bd38d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/owner-compat-inject.patch"
+sha256 = "c84085f8cd3f3dc74c9f6de5476d8cb2356c811f111a1ae034e960c92cfceeab"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/owner-compat-inject.patch@f7ea553bd38d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-locationd-state-deadlock.patch"
+sha256 = "d1a5d6ef3fb945f223304546e5e5fcc4be9ee3dccb3979985d33ffdb1ffacc52"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-locationd-state-deadlock.patch@f7ea553bd38d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-jetsam-swap-policy.patch"
+sha256 = "29eff08e2e2856abbd8a8e92ea131923e582533bd178cc0fe712a4f10e47d2de"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-jetsam-swap-policy.patch@f7ea553bd38d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-dyld-16k-image-alignment.patch"
+sha256 = "c19c4d5389c530d1bac12038b7685b3930adea554af58938e1af8a191ad0db0d"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-dyld-16k-image-alignment.patch@f7ea553bd38d"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-bt-h4-prestop-pac-guard.patch"
+sha256 = "2aa31e2868cce75358044e79017d2180049005c3ca8611758f254a87c80733b6"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-bt-h4-prestop-pac-guard.patch@6c8423f5850e"
+
+[[patch]]
+file = "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-materialize-library-apple.patch"
+sha256 = "8e6b00e1e32a15c497ff4e501abbc4c749e0110b6b97933a2df2b067b8854485"
+reason = "macOS-27 (26C5035r) OS profile specific patch; retained in exact downstream OS patch order."
+owner = "rpone"
+review_when = "Re-evaluate on UCK or macOS OS profile upgrade"
+origin = "UniXNU:profiles/os/macos-27.3-26C5035r/patches/xnu-12377/macos-materialize-library-apple.patch@553314757006"

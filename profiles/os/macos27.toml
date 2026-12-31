@@ -1,0 +1,52 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+# Copyright (C) 2026 The YouNiXNU Project
+
+schema_version = 1
+
+[os]
+id = "macos27"
+family = "macos"
+version = "27.3"
+build = "26C5035r"
+abi_version = "27.0"
+xnu_generation = "xnu-12377"
+xnu_upstream_tag = "xnu-12377.121.6"
+display_name = "macOS 27.3 (26C5035r)"
+
+[kernel]
+default_configuration = "DEVELOPMENT"
+make_args = [
+    "DEPLOYMENT_TARGET_FLAGS=-miphoneos-version-min=27.0 -DXNU_TARGET_OS_OSX",
+    "DEPLOYMENT_LINKER_FLAGS=-Wl,-ios_version_min,27.0",
+]
+driverkit_tag = "xnu-12377.121.6"
+trustcache_tag = "xnu-8796.101.5"
+boot_args = []
+config_fragments = [
+    "external/unixnu/profiles/arch/arm64e/configs/common.config",
+    "external/unixnu/profiles/os/macos-27.3-26C5035r/configs/macos.config",
+]
+patch_series = "patches/macos27.toml"
+
+[components]
+required = []
+archive_order = []
+
+[external_inputs]
+required = [
+    "KernelCache",
+    "DeviceTree",
+    "StaticTrustCache",
+    "Cryptex1,SystemTrustCache",
+    "Cryptex1,AppTrustCache",
+]
+notes = "External Apple IPSW/KernelCache/TrustCache inputs remain outside the source tree; verified donor profile is macos-27.3-26C5035r (Mac17,11 / k114cap)."
+
+[vars]
+OS_DARWIN_VERSION = "25.5.0"
+OS_XNU_TARGET = "macosx"
+OS_DONOR_PRODUCT = "Mac17,11"
+OS_DONOR_DEVICE_CLASS = "k114cap"
+OS_DONOR_CHIP_ID = 24656
+OS_DONOR_BOARD_ID = 4
+OS_XNU_UPSTREAM_COMMIT = "ac9718fb1af618d5ce8678d0dc6e8a58f252216f"

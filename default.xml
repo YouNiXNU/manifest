@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: BSD-2-Clause-Patent -->
+<!-- Copyright (C) 2026 The YouNiXNU Project -->
+<manifest>
+  <!-- Relative fetch="." resolves via git-repo urljoin to the sibling directory/org of the manifest URL -->
+  <remote name="younixnu" fetch="." />
+  <remote name="unixnu" fetch="https://github.com/UniXNU" />
+
+  <default remote="younixnu" revision="main" sync-j="4" />
+
+  <!-- Platform-common repositories only (device and SoC repos are added via manual clone or .repo/local_manifests/) -->
+  <project
+      name="build"
+      path="build"
+      remote="younixnu"
+      revision="0712a3fe4555255856dac4e6288caf7607eaac33"
+      upstream="main" />
+
+  <project
+      name="kernel_common"
+      path="kernel/common"
+      remote="younixnu"
+      revision="829e086c13e38e1e62c42f493cbaf04dc31a3930"
+      upstream="uck-12377" />
+
+  <project
+      name="UniXNU"
+      path="external/unixnu"
+      remote="unixnu"
+      revision="ae0b6c4f0b57503eeafd2d796ca98abb81c5342a"
+      upstream="main" />
+</manifest>
