@@ -1,0 +1,49 @@
+<!-- SPDX-License-Identifier: BSD-2-Clause-Patent -->
+<!-- Copyright (C) 2026 The YouNiXNU Project -->
+
+<p align="center">
+  <a href="README.md">English</a> | 简体中文
+</p>
+
+# YouNiXNU Manifest
+
+YouNiXNU 的 Repo 清单、共享 OS 配置与发布策略。
+
+## 内容
+
+| 路径 | 内容 |
+| --- | --- |
+| `default.xml` | 公共平台仓库（`build`、`kernel/common`、`external/unixnu`） |
+| `profiles/os/` | 共享 OS 配置与系统级补丁清单 |
+| `release-policy.toml` | 发布目标策略 |
+
+## 同步
+
+```sh
+repo init -u https://github.com/YouNiXNU/manifest -b main -m default.xml
+repo sync
+```
+
+## 接入设备
+
+直接克隆设备与 SoC 仓库：
+
+```sh
+git clone "${DEVICE_REPO_URL:?}" device/<vendor>/<codename>
+git clone "${SOC_REPO_URL:?}" hardware/<vendor>/<soc>
+```
+
+示例（`sheng`，macOS 内核构建）：
+
+```sh
+mkdir -p .repo/local_manifests
+curl -fsSL https://raw.githubusercontent.com/YouNiXNU/device_xiaomi_sheng/main/local_manifests/sheng-kernel.xml \
+  -o .repo/local_manifests/sheng-kernel.xml
+repo sync
+```
+
+仅做 `sheng` 配置、DTB 与 ADT 检查时，将 `sheng-kernel.xml` 替换为 `sheng.xml`。
+
+## 许可证
+
+BSD-2-Clause-Patent，详见 [LICENSE](LICENSE)。
