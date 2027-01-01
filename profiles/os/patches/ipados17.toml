@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+# Copyright (C) 2026 The YouNiXNU Project
+# iPadOS 17.7.11 (21H461) OS-scope XNU patch series.
+# No OS-scope XNU patches are currently required; board and SoC patches belong
+# in the device and SoC repositories.
+
+schema_version = 1
+os = "ipados17"
+xnu = "xnu-10063"
+patch_root = "external/unixnu"
