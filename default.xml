@@ -13,7 +13,7 @@
       name="build"
       path="build"
       remote="younixnu"
-      revision="0712a3fe4555255856dac4e6288caf7607eaac33"
+      revision="30c7c250bfde3156020dbdfc44288de04198e22c"
       upstream="main" />
 
   <project
@@ -27,6 +27,6 @@
       name="UniXNU"
       path="external/unixnu"
       remote="unixnu"
-      revision="ae0b6c4f0b57503eeafd2d796ca98abb81c5342a"
+      revision="042e974199c8ca7f9af467aee1d818d1f9a3bbd5"
       upstream="main" />
 </manifest>
