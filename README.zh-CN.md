@@ -55,19 +55,6 @@ repo sync
 
 仅做 `pong` 配置、DTB 与 ADT 检查时，将 `pong-kernel.xml` 替换为 `pong.xml`。
 
-示例（`kebab`，OnePlus 8T / SM8250）：
-
-```sh
-mkdir -p .repo/local_manifests
-curl -fsSL https://raw.githubusercontent.com/chizuki67889/device_oneplus_kebab/main/local_manifests/kebab-kernel.xml \
-  -o .repo/local_manifests/kebab-kernel.xml
-repo sync
-```
-
-仅做 `kebab` 配置、DTB 与 ADT 检查时，将 `kebab-kernel.xml` 替换为 `kebab.xml`。
-
-> **Native UCK 提示：** kebab 目标正在切到 `kernel/common` 的 `uck-10063` base。在该 branch 与 device 仓库被 YouNiXNU 收錄前，请使用 `chizuki67889/manifest` 的 `kebab-uck` branch；上面的官方 main 命令会解析到 `kernel_common` `uck-12377`。
-
 ## 已接入设备
 
 | 设备 | Product | SoC 仓库 | 机型仓库 |
@@ -75,8 +62,6 @@ repo sync
 | Xiaomi Pad 6S Pro (`sheng`) | `uni_sheng` | `UniXNU/UniXNU-sm8550-common` | [`YouNiXNU/device_xiaomi_sheng`](https://github.com/YouNiXNU/device_xiaomi_sheng) |
 | Nothing Phone (2) (`pong`) | `uni_pong` | [`YouNiXNU/sm8475_common`](https://github.com/YouNiXNU/sm8475_common) | [`YouNiXNU/device_nothing_pong`](https://github.com/YouNiXNU/device_nothing_pong) |
 | OnePlus 8T (`kebab`) | `uni_kebab` | [`chizuki67889/sm8250_common`](https://github.com/chizuki67889/sm8250_common) | [`chizuki67889/device_oneplus_kebab`](https://github.com/chizuki67889/device_oneplus_kebab) |
-
-> **待转入 YouNiXNU org：** OnePlus 8T（`kebab`）的 device 与 SoC 仓库目前暂由 [`chizuki67889`](https://github.com/chizuki67889) 托管，待转入 YouNiXNU 组织后会更新链接。
 
 ## 许可证
 
