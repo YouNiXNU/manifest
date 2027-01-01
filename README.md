@@ -55,12 +55,26 @@ repo sync
 
 For lightweight config, DTB, and ADT checks on `pong`, use `pong.xml` instead of `pong-kernel.xml`.
 
+Example (`kebab`, OnePlus 8T / SM8250):
+
+```sh
+mkdir -p .repo/local_manifests
+curl -fsSL https://raw.githubusercontent.com/chizuki67889/device_oneplus_kebab/main/local_manifests/kebab-kernel.xml \
+  -o .repo/local_manifests/kebab-kernel.xml
+repo sync
+```
+
+For lightweight config, DTB, and ADT checks on `kebab`, use `kebab.xml` instead of `kebab-kernel.xml`.
+
 ## Supported Devices
 
 | Device | Product | SoC Repo | Device Repo |
 | --- | --- | --- | --- |
 | Xiaomi Pad 6S Pro (`sheng`) | `uni_sheng` | `UniXNU/UniXNU-sm8550-common` | [`YouNiXNU/device_xiaomi_sheng`](https://github.com/YouNiXNU/device_xiaomi_sheng) |
 | Nothing Phone (2) (`pong`) | `uni_pong` | [`YouNiXNU/sm8475_common`](https://github.com/YouNiXNU/sm8475_common) | [`YouNiXNU/device_nothing_pong`](https://github.com/YouNiXNU/device_nothing_pong) |
+| OnePlus 8T (`kebab`) | `uni_kebab` | [`chizuki67889/sm8250_common`](https://github.com/chizuki67889/sm8250_common) | [`chizuki67889/device_oneplus_kebab`](https://github.com/chizuki67889/device_oneplus_kebab) |
+
+> **Pending org transfer:** the OnePlus 8T (`kebab`) device and SoC repositories are currently hosted under [`chizuki67889`](https://github.com/chizuki67889) pending transfer to the YouNiXNU organization.
 
 ## License
 
