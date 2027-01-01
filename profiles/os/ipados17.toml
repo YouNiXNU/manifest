@@ -1,7 +1,5 @@
 # SPDX-License-Identifier: BSD-2-Clause-Patent
-# iPadOS 17.7.11 (21H461) OS-scope profile for the YouNiXNU kebab port.
-# The legacy UniXNU profile supplies the actual XNU 10063 build/ADT/IPSW inputs;
-# this new-schema profile exposes the same release to the refactored build.
+# Copyright (C) 2026 The YouNiXNU Project
 
 schema_version = 1
 
@@ -27,7 +25,6 @@ boot_args = []
 config_fragments = [
     "external/unixnu/profiles/arch/arm64/configs/common.config",
     "external/unixnu/profiles/os/ipados-17.7.11-21H461/configs/ipados.config",
-    "hardware/qcom/sm8250/configs/sm8250.config",
 ]
 
 patch_series = "patches/ipados17.toml"
@@ -43,7 +40,7 @@ required = [
     "StaticTrustCache",
     "Cryptex1,SystemTrustCache",
 ]
-notes = "External Apple iPadOS 17.7.11/21H461 IPSW inputs. The legacy kebab build pins iPad_Pro_HFR_17.7.11_21H461_Restore.ipsw, product iPad7,1 / j120ap, chip_id 0x8011, board_id 12."
+notes = "External Apple iPadOS 17.7.11/21H461 IPSW inputs; verified donor profile is ipados-17.7.11-21H461 (iPad7,1 / j120ap)."
 
 [vars]
 OS_DARWIN_VERSION = "23.6.0"
