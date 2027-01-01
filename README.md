@@ -74,8 +74,6 @@ For lightweight config, DTB, and ADT checks on `kebab`, use `kebab.xml` instead 
 | Nothing Phone (2) (`pong`) | `uni_pong` | [`YouNiXNU/sm8475_common`](https://github.com/YouNiXNU/sm8475_common) | [`YouNiXNU/device_nothing_pong`](https://github.com/YouNiXNU/device_nothing_pong) |
 | OnePlus 8T (`kebab`) | `uni_kebab` | [`chizuki67889/sm8250_common`](https://github.com/chizuki67889/sm8250_common) | [`chizuki67889/device_oneplus_kebab`](https://github.com/chizuki67889/device_oneplus_kebab) |
 
-> **Pending org transfer:** the OnePlus 8T (`kebab`) device and SoC repositories are currently hosted under [`chizuki67889`](https://github.com/chizuki67889) pending transfer to the YouNiXNU organization.
-
 ## License
 
 BSD-2-Clause-Patent. See [LICENSE](LICENSE).
