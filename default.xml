@@ -13,14 +13,14 @@
       name="build"
       path="build"
       remote="younixnu"
-      revision="49ece72b5be466823030396a371de112b147a002"
+      revision="fe23ba0a48a0d6959f9556fd0856dec7be093f79"
       upstream="main" />
 
   <project
       name="kernel_common"
       path="kernel/common"
       remote="younixnu"
-      revision="829e086c13e38e1e62c42f493cbaf04dc31a3930"
+      revision="7e8e5f32ac5f8d8ffbf493637c4a5f5790109df2"
       upstream="uck-12377" />
 
   <project
