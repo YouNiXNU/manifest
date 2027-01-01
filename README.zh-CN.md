@@ -44,23 +44,11 @@ repo sync
 
 仅做 `sheng` 配置、DTB 与 ADT 检查时，将 `sheng-kernel.xml` 替换为 `sheng.xml`。
 
-示例（`pong`，Nothing Phone (2) / SM8475）：
-
-```sh
-mkdir -p .repo/local_manifests
-curl -fsSL https://raw.githubusercontent.com/YouNiXNU/device_nothing_pong/main/local_manifests/pong-kernel.xml \
-  -o .repo/local_manifests/pong-kernel.xml
-repo sync
-```
-
-仅做 `pong` 配置、DTB 与 ADT 检查时，将 `pong-kernel.xml` 替换为 `pong.xml`。
-
 ## 已接入设备
 
 | 设备 | Product | SoC 仓库 | 机型仓库 |
 | --- | --- | --- | --- |
 | Xiaomi Pad 6S Pro (`sheng`) | `uni_sheng` | `UniXNU/UniXNU-sm8550-common` | [`YouNiXNU/device_xiaomi_sheng`](https://github.com/YouNiXNU/device_xiaomi_sheng) |
-| Nothing Phone (2) (`pong`) | `uni_pong` | [`YouNiXNU/sm8475_common`](https://github.com/YouNiXNU/sm8475_common) | [`YouNiXNU/device_nothing_pong`](https://github.com/YouNiXNU/device_nothing_pong) |
 
 ## 许可证
 
