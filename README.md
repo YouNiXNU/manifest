@@ -55,19 +55,6 @@ repo sync
 
 For lightweight config, DTB, and ADT checks on `pong`, use `pong.xml` instead of `pong-kernel.xml`.
 
-Example (`kebab`, OnePlus 8T / SM8250):
-
-```sh
-mkdir -p .repo/local_manifests
-curl -fsSL https://raw.githubusercontent.com/chizuki67889/device_oneplus_kebab/main/local_manifests/kebab-kernel.xml \
-  -o .repo/local_manifests/kebab-kernel.xml
-repo sync
-```
-
-For lightweight config, DTB, and ADT checks on `kebab`, use `kebab.xml` instead of `kebab-kernel.xml`.
-
-> **Native UCK note:** the kebab target is being moved to `kernel/common` with an `uck-10063` base. Until that branch and the device repositories are adopted by YouNiXNU, use the `chizuki67889/manifest` `kebab-uck` branch; the official-main commands above resolve `kernel_common` `uck-12377`.
-
 ## Supported Devices
 
 | Device | Product | SoC Repo | Device Repo |
