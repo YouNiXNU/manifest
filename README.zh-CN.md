@@ -66,6 +66,8 @@ repo sync
 
 仅做 `kebab` 配置、DTB 与 ADT 检查时，将 `kebab-kernel.xml` 替换为 `kebab.xml`。
 
+> **Native UCK 提示：** kebab 目标正在切到 `kernel/common` 的 `uck-10063` base。在该 branch 与 device 仓库被 YouNiXNU 收錄前，请使用 `chizuki67889/manifest` 的 `kebab-uck` branch；上面的官方 main 命令会解析到 `kernel_common` `uck-12377`。
+
 ## 已接入设备
 
 | 设备 | Product | SoC 仓库 | 机型仓库 |
