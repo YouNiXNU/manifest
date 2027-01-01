@@ -44,6 +44,24 @@ repo sync
 
 For lightweight config, DTB, and ADT checks on `sheng`, use `sheng.xml` instead of `sheng-kernel.xml`.
 
+Example (`pong`, Nothing Phone (2) / SM8475):
+
+```sh
+mkdir -p .repo/local_manifests
+curl -fsSL https://raw.githubusercontent.com/YouNiXNU/device_nothing_pong/main/local_manifests/pong-kernel.xml \
+  -o .repo/local_manifests/pong-kernel.xml
+repo sync
+```
+
+For lightweight config, DTB, and ADT checks on `pong`, use `pong.xml` instead of `pong-kernel.xml`.
+
+## Supported Devices
+
+| Device | Product | SoC Repo | Device Repo |
+| --- | --- | --- | --- |
+| Xiaomi Pad 6S Pro (`sheng`) | `uni_sheng` | `UniXNU/UniXNU-sm8550-common` | [`YouNiXNU/device_xiaomi_sheng`](https://github.com/YouNiXNU/device_xiaomi_sheng) |
+| Nothing Phone (2) (`pong`) | `uni_pong` | [`YouNiXNU/sm8475_common`](https://github.com/YouNiXNU/sm8475_common) | [`YouNiXNU/device_nothing_pong`](https://github.com/YouNiXNU/device_nothing_pong) |
+
 ## License
 
 BSD-2-Clause-Patent. See [LICENSE](LICENSE).
