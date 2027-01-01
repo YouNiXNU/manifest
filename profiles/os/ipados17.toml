@@ -1,0 +1,55 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+# iPadOS 17.7.11 (21H461) OS-scope profile for the YouNiXNU kebab port.
+# The legacy UniXNU profile supplies the actual XNU 10063 build/ADT/IPSW inputs;
+# this new-schema profile exposes the same release to the refactored build.
+
+schema_version = 1
+
+[os]
+id = "ipados17"
+family = "ipados"
+version = "17.7.11"
+build = "21H461"
+abi_version = "17.0"
+xnu_generation = "xnu-10063"
+xnu_upstream_tag = "xnu-10063.141.1"
+display_name = "iPadOS 17.7.11 (21H461)"
+
+[kernel]
+default_configuration = "DEVELOPMENT"
+make_args = [
+    "DEPLOYMENT_TARGET_FLAGS=-miphoneos-version-min=17.0 -DXNU_TARGET_OS_IOS",
+    "DEPLOYMENT_LINKER_FLAGS=-Wl,-ios_version_min,17.0",
+]
+driverkit_tag = "xnu-10063.121.3"
+trustcache_tag = "xnu-8796.101.5"
+boot_args = []
+config_fragments = [
+    "external/unixnu/profiles/arch/arm64/configs/common.config",
+    "external/unixnu/profiles/os/ipados-17.7.11-21H461/configs/ipados.config",
+    "hardware/qcom/sm8250/configs/sm8250.config",
+]
+
+patch_series = "patches/ipados17.toml"
+
+[components]
+required = []
+archive_order = []
+
+[external_inputs]
+required = [
+    "KernelCache",
+    "DeviceTree",
+    "StaticTrustCache",
+    "Cryptex1,SystemTrustCache",
+]
+notes = "External Apple iPadOS 17.7.11/21H461 IPSW inputs. The legacy kebab build pins iPad_Pro_HFR_17.7.11_21H461_Restore.ipsw, product iPad7,1 / j120ap, chip_id 0x8011, board_id 12."
+
+[vars]
+OS_DARWIN_VERSION = "23.6.0"
+OS_XNU_TARGET = "ios"
+OS_DONOR_PRODUCT = "iPad7,1"
+OS_DONOR_DEVICE_CLASS = "j120ap"
+OS_DONOR_CHIP_ID = 32785
+OS_DONOR_BOARD_ID = 12
+OS_XNU_UPSTREAM_COMMIT = "d8b80295118ef25ac3a784134bcf95cd8e88109f"
