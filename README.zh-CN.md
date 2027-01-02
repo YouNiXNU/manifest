@@ -44,12 +44,6 @@ repo sync
 
 仅做 `sheng` 配置、DTB 与 ADT 检查时，将 `sheng-kernel.xml` 替换为 `sheng.xml`。
 
-## 已接入设备
-
-| 设备 | Product | SoC 仓库 | 机型仓库 |
-| --- | --- | --- | --- |
-| Xiaomi Pad 6S Pro (`sheng`) | `uni_sheng` | `UniXNU/UniXNU-sm8550-common` | [`YouNiXNU/device_xiaomi_sheng`](https://github.com/YouNiXNU/device_xiaomi_sheng) |
-
 ## 许可证
 
 BSD-2-Clause-Patent，详见 [LICENSE](LICENSE)。
