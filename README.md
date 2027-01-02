@@ -44,12 +44,6 @@ repo sync
 
 For lightweight config, DTB, and ADT checks on `sheng`, use `sheng.xml` instead of `sheng-kernel.xml`.
 
-## Supported Devices
-
-| Device | Product | SoC Repo | Device Repo |
-| --- | --- | --- | --- |
-| Xiaomi Pad 6S Pro (`sheng`) | `uni_sheng` | `UniXNU/UniXNU-sm8550-common` | [`YouNiXNU/device_xiaomi_sheng`](https://github.com/YouNiXNU/device_xiaomi_sheng) |
-
 ## License
 
 BSD-2-Clause-Patent. See [LICENSE](LICENSE).
